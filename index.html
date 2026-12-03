@@ -3,13 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>소연 · SOYEON | Frontend Developer Portfolio</title>
+    <!-- <title>소연 · SOYEON | Frontend Developer Portfolio</title> -->
+    <title>소연 · SOYEON | Web Publisher Portfolio</title>
     <link rel="stylesheet" href="./css/reset.css" />
     <link rel="stylesheet" href="./css/font.css" />
-    <link rel="stylesheet" href="./css/common.css" />
+    <link rel="stylesheet" href="./css/common.css?v=3" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-    <script src="./js/common.js" defer></script>
+    <script src="./js/common.js?v=3" defer></script>
   </head>
 
   <body>
@@ -28,8 +29,6 @@
           <a class="menu" href="#skills">Skills</a>
           <a class="menu" href="#contact">Contact</a>
         </nav>
-
-        <a class="nav_contact" href="mailto:hello@example.com">Let's talk<span>↗</span></a>
       </div>
     </header>
     <!-- // [E] header -->
@@ -42,12 +41,16 @@
 
           <div class="home_copy reveal">
             <p class="eyebrow">HELLO, I'M SOYEON KIM</p>
+            <!--
             <h1>사용자 경험을<br /><em>코드로 구현하는</em><br />프론트엔드 개발자</h1>
             <p class="home_text">복잡한 서비스를 쉽게 이해하고 사용할 수 있도록<br class="desktop_only"/> 구조와 인터랙션을 설계합니다.</p>
+            -->
+            <h1>화면의 디테일을<br /><em>코드로 완성하는</em><br />웹 퍼블리셔</h1>
+            <p class="home_text">Figma 디자인을 브라우저에서 완벽하게 재현하고<br class="desktop_only"/> 반응형 마크업과 접근성으로 완성도 높은 화면을 만듭니다.</p>
+            
 
             <div class="home_actions">
               <a class="button btn_primary" href="#projects">프로젝트 보기<span>↓</span></a>
-              <a class="text_link" href="mailto:hello@example.com">이메일 보내기<span>↗</span></a>
             </div>
           </div>
 
@@ -55,12 +58,20 @@
             <div class="card_img img_one"></div>
             <div class="card_img img_two"></div>
             
+            <!-- 
             <div class="img_card img_card_main">
               <span class="img_label">FRONTEND</span>
               <strong>BUILD<br />WITH<br />CARE<span>.</span></strong>
             </div>
+            -->
 
-            <div class="img_card img_card_small">UI / UX<br /><span>2026</span></div>
+            <div class="img_card img_card_main">
+              <span class="img_label">PUBLISHER</span>
+              <strong>BUILD<br />WITH<br />CARE<span>.</span></strong>
+            </div>
+
+            <!-- <div class="img_card img_card_small">UI / UX<br /><span>2026</span></div> -->
+            <div class="img_card img_card_small">HTML / CSS<br /><span>2026</span></div>
 
             <div class="img_dot pink"></div>
             <div class="img_dot green"></div>
@@ -75,11 +86,18 @@
         <div class="container about_grid">
           <p class="section_label">01 / ABOUT</p>
           <div class="about_content reveal">
-            <h2>디자인의 의도를 이해하고<br />사용자의 행동으로 연결합니다.</h2>
+            <!-- <h2>디자인의 의도를 이해하고<br />사용자의 행동으로 연결합니다.</h2>
             <p>
               프론트엔드는 화면을 만드는 일을 넘어, 사용자가 서비스를 경험하는
               흐름을 만드는 일이라고 생각합니다.<span class="break">컴포넌트의 재사용성과 접근성,
               반응형 환경까지 고민하며 오래 유지되는 UI를 구현하려고 합니다.</span>
+            </p> -->
+
+            <h2>디자인의 의도를 이해하고<br />화면에 정확히 담아냅니다.</h2>
+            <p>
+              퍼블리싱은 단순한 화면 작업이 아니라, 디자인의 의도를
+              브라우저에서 온전히 재현하는 일이라고 생각합니다.<span class="break">반응형 마크업과 웹 접근성,
+              크로스브라우징까지 고민하며 품질 높은 화면을 구현하려고 합니다.</span>
             </p>
           </div>
         </div>
@@ -91,9 +109,11 @@
         <div class="container">
           <div class="section-heading reveal">
             <p class="section_label">02 / SELECTED WORK</p>
-            <h2>문제를 발견하고,<br /><em>경험으로 해결한 프로젝트</em></h2>
+            <!-- <h2>문제를 발견하고,<br /><em>경험으로 해결한 프로젝트</em></h2> -->
+            <h2>디자인을 완성하고,<br /><em>품질로 증명한 프로젝트</em></h2>
           </div>
 
+          <!-- 
           <article class="featured-project reveal">
             <div class="project-visual swatchure-visual">
               <div class="browser-bar">
@@ -154,6 +174,7 @@
               </div>
             </div>
           </article>
+          -->
 
           <div class="project-grid">
             <article class="project-card reveal">
@@ -162,7 +183,7 @@
               </div>
 
               <div class="card-meta">
-                <span>PROJECT 02 · TEAM PROJECT</span><span>2026</span>
+                <span>PROJECT 01 · TEAM PROJECT</span><span>2026</span>
               </div>
               <h3>Caring</h3>
               <p>제주 렌트카 가격비교 서비스 돌하루팡의 UX/UI 리뉴얼 프로젝트</p>
@@ -196,7 +217,7 @@
               </div>
 
               <div class="card-meta">
-                <span>PROJECT 03 · TEAM PROJECT</span><span>2026</span>
+                <span>PROJECT 02 · TEAM PROJECT</span><span>2026</span>
               </div>
               <h3>고정콕</h3>
               <p>구독 서비스, 월세, 통신비처럼 흩어진 고정지출을 한곳에서 관리하는<br>웹 서비스</p>
@@ -227,7 +248,6 @@
             </article>
           </div>
 
-          <!-- [S] 02-2 / PUBLISHING WORKS — portfolio-publisher Works 슬라이드 이식 -->
           <div class="works-block reveal">
             <div class="works-block-head">
               <p class="section_label">02-2 / PUBLISHING WORKS</p>
@@ -240,135 +260,156 @@
         <div class="works-slider-block">
           <div class="swiper works-slider">
             <div class="swiper-wrapper">
-              <div class="swiper-slide works-slide w1-1">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)러닝앤코 작업물</p>
-                      <strong>팬그램온</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">
-                        메인페이지, 커리큘럼, 프로그램,<br />
-                        문의하기, Campus List
-                      </p>
-                      <p>작업기간 : 4주</p>
-                      <p>사용 툴 : 포토샵, VScode</p>
-                      <p>퍼블리싱 기여도 : 100%</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://pangramon.biz"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w1-1"></div>
+
+                <div class="card-meta">
+                  <span>(주)러닝앤코 작업물</span>
+                </div>
+                <h3>팬그램온</h3>
+                <p>메인페이지, 커리큘럼, 프로그램,<br />문의하기, Campus List</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">4주</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">100%</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-pink">Photoshop</span>
+                  <span class="tag tag-green">VS Code</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://pangramon.biz" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
 
-              <div class="swiper-slide works-slide w1-2">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)러닝앤코 작업물</p>
-                      <strong>EasyUtter</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">인트로, 메인페이지</p>
-                      <p>작업기간 : 4주</p>
-                      <p>사용 툴 : 포토샵, VScode</p>
-                      <p>퍼블리싱 기여도 : 90% (부사수로 참여)</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://easyutter.com/login_form.php"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w1-2"></div>
+
+                <div class="card-meta">
+                  <span>(주)러닝앤코 작업물</span>
+                </div>
+                <h3>EasyUtter</h3>
+                <p>인트로, 메인페이지</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">4주</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">90% (부사수로 참여)</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-pink">Photoshop</span>
+                  <span class="tag tag-green">VS Code</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://easyutter.com/login_form.php" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
 
-              <div class="swiper-slide works-slide w1-3">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)러닝앤코 작업물</p>
-                      <strong>원바이트월드<br />홍보페이지</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">
-                        인트로, 메인페이지, 영어사람,<br />
-                        T.I.M.E., 페르소나, 원바이트월드 패스
-                      </p>
-                      <p>작업기간 : 4주</p>
-                      <p>사용 툴 : 포토샵, VScode</p>
-                      <p>퍼블리싱 기여도 : 100%</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://onebite-world.com"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w1-3"></div>
+
+                <div class="card-meta">
+                  <span>(주)러닝앤코 작업물</span>
+                </div>
+                <h3>원바이트월드 홍보페이지</h3>
+                <p>인트로, 메인페이지, 영어사람,<br />T.I.M.E., 페르소나, 원바이트월드 패스</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">4주</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">100%</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-pink">Photoshop</span>
+                  <span class="tag tag-green">VS Code</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://onebite-world.com" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
 
-              <div class="swiper-slide works-slide w1-4">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)러닝앤코 작업물</p>
-                      <strong>원바이트월드</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">인트로, 메인페이지</p>
-                      <p>작업기간 : 4주</p>
-                      <p>사용 툴 : 포토샵, VScode</p>
-                      <p>퍼블리싱 기여도 : 90% (부사수로 참여)</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://1biteworld.com/login_form.php"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w1-4"></div>
+
+                <div class="card-meta">
+                  <span>(주)러닝앤코 작업물</span>
+                </div>
+                <h3>원바이트월드</h3>
+                <p>인트로, 메인페이지</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">4주</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">90% (부사수로 참여)</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-pink">Photoshop</span>
+                  <span class="tag tag-green">VS Code</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://1biteworld.com/login_form.php" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
 
-              <div class="swiper-slide works-slide w1-5">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)러닝앤코 작업물</p>
-                      <strong>EVERYDAY<br />ONEBITE</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">메인페이지 (스킨 4종류)</p>
-                      <p>작업기간 : 4주</p>
-                      <p>사용 툴 : 포토샵, VScode</p>
-                      <p>퍼블리싱 기여도 : 100%</p>
-                    </div>
-                  </div>
-                  <a
-                    href="http://everydayonebite.com"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w1-5"></div>
+
+                <div class="card-meta">
+                  <span>(주)러닝앤코 작업물</span>
+                </div>
+                <h3>EVERYDAY ONEBITE</h3>
+                <p>메인페이지 (스킨 4종류)</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">4주</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">100%</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-pink">Photoshop</span>
+                  <span class="tag tag-green">VS Code</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="http://everydayonebite.com" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
             </div>
-          </div>
-          <div class="container works-controls">
-            <div class="swiper-pagination"></div>
           </div>
         </div>
 
@@ -376,108 +417,127 @@
         <div class="works-slider-block second">
           <div class="swiper works-slider">
             <div class="swiper-wrapper">
-              <div class="swiper-slide works-slide w2-1">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)시아나 작업물</p>
-                      <strong>중소기업 중앙회<br />대고객 시스템 개편</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">전체 화면 퍼블리싱 (PC/MO)</p>
-                      <p>작업기간 : 3개월</p>
-                      <p>사용 툴 : 피그마, 인텔리제이</p>
-                      <p>퍼블리싱 기여도 : 100%</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://www.kbiz.or.kr/ko/index/index.do"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w2-1"></div>
+
+                <div class="card-meta">
+                  <span>(주)시아나 작업물</span>
+                </div>
+                <h3>중소기업 중앙회 대고객 시스템 개편</h3>
+                <p>전체 화면 퍼블리싱 (PC/MO)</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">3개월</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">100%</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-beige">Figma</span>
+                  <span class="tag tag-pink">IntelliJ</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://www.kbiz.or.kr/ko/index/index.do" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
 
-              <div class="swiper-slide works-slide w2-2">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)시아나 작업물</p>
-                      <strong>sc제일은행<br />웹 접근성 향상</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">웹 접근성 퍼블리싱</p>
-                      <p>작업기간 : 5개월</p>
-                      <p>사용 툴 : VScode</p>
-                      <p>퍼블리싱 기여도 : 100%</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://open.standardchartered.co.kr/login/index"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w2-2"></div>
+
+                <div class="card-meta">
+                  <span>(주)시아나 작업물</span>
+                </div>
+                <h3>sc제일은행 웹 접근성 향상</h3>
+                <p>웹 접근성 퍼블리싱</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">5개월</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">100%</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-green">VS Code</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://open.standardchartered.co.kr/login/index" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
 
-              <div class="swiper-slide works-slide w2-3">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)시아나 작업물</p>
-                      <strong>현대제철 전자상거래<br />플랫폼 고도화(HCORE STORE)</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">전체 화면 퍼블리싱 (PC/MO)</p>
-                      <p>작업기간 : 7개월</p>
-                      <p>사용 툴 : 피그마, VScode</p>
-                      <p>퍼블리싱 기여도 : 100%</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://hcorestore.hyundai-steel.com"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w2-3"></div>
+
+                <div class="card-meta">
+                  <span>(주)시아나 작업물</span>
+                </div>
+                <h3>현대제철 전자상거래 플랫폼 고도화(HCORE STORE)</h3>
+                <p>전체 화면 퍼블리싱 (PC/MO)</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">7개월</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">100%</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-beige">Figma</span>
+                  <span class="tag tag-green">VS Code</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://hcorestore.hyundai-steel.com" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
 
-              <div class="swiper-slide works-slide w2-4">
-                <div class="works-content">
-                  <div class="works-inner">
-                    <div class="works-title">
-                      <p>(주)시아나 작업물</p>
-                      <strong>공제기금 홈페이지<br />메인화면 및 CSS 개선 용역</strong>
-                    </div>
-                    <div class="works-text">
-                      <p class="pages">메인페이지 (PC/MO)</p>
-                      <p>작업기간 : 4주</p>
-                      <p>사용 툴 : 피그마, 인텔리제이</p>
-                      <p>퍼블리싱 기여도 : 100%</p>
-                    </div>
-                  </div>
-                  <a
-                    href="https://fund.kbiz.or.kr/index.do"
-                    target="_blank"
-                    rel="noopener"
-                    class="works-btn"
-                    >CLICK</a
-                  >
+              <div class="swiper-slide works-slide">
+                <div class="project-thumb works-thumb w2-4"></div>
+
+                <div class="card-meta">
+                  <span>(주)시아나 작업물</span>
+                </div>
+                <h3>공제기금 홈페이지 메인화면 및 CSS 개선 용역</h3>
+                <p>메인페이지 (PC/MO)</p>
+
+                <ul class="card-facts">
+                  <li>
+                    <span class="fact-label">기간</span>
+                    <span class="fact-value">4주</span>
+                  </li>
+                  <li>
+                    <span class="fact-label">퍼블리싱 기여도</span>
+                    <span class="fact-value">100%</span>
+                  </li>
+                </ul>
+
+                <div class="card-tags">
+                  <span class="tag tag-beige">Figma</span>
+                  <span class="tag tag-pink">IntelliJ</span>
+                </div>
+
+                <div class="card project-links">
+                  <a href="https://fund.kbiz.or.kr/index.do" target="_blank" rel="noopener">CLICK</a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="container works-controls">
-            <div class="swiper-pagination"></div>
-          </div>
         </div>
-        <!-- // [E] 02-2 / PUBLISHING WORKS -->
       </section>
       <!-- // [E] projects -->
 
@@ -488,6 +548,7 @@
           <div class="skills_content reveal">
             <h2>배운 것을 실제 문제에<br />적용하며 성장합니다.</h2>
             <div class="skill_list">
+              <!--
               <div>
                 <span>01</span><strong>Frontend</strong>
                 <p>React · TypeScript · Next.js<br />HTML · CSS · JavaScript</p>
@@ -502,6 +563,20 @@
                 <span>03</span><strong>Workflow</strong>
                 <p>Git · GitHub · Figma<br />Vite · Express · Supabase</p>
               </div>
+              -->
+
+              <div>
+                <span>01</span><strong>Publishing</strong>
+                <p>HTML · CSS · JavaScript<br />Responsive Web · Web Accessibility</p>
+              </div>
+              <div>
+                <span>02</span><strong>Styling & UI</strong>
+                <p>CSS Modules · Tailwind CSS<br />Figma · Git · GitHub</p>
+              </div>
+              <div>
+                <span>03</span><strong>Frontend</strong>
+                <p>React · Vite<br />Supabase · Vercel</p>
+              </div>
             </div>
           </div>
         </div>
@@ -513,11 +588,12 @@
         <div class="container contact_inner reveal">
           <p class="section_label">04 / CONTACT</p>
           <h2>함께 더 나은 경험을<br /><em>만들어보고 싶습니다.</em></h2>
-          <a class="email_link" href="mailto:hello@example.com">j.2lly.k@gmail.com<span>↗</span></a>
+          <a class="email_link" href="javascript:void(0)">j.2lly.k@gmail.com<span>↗</span></a>
 
           <div class="contact_bottom">
             <span>© 2026 SOYEON KIM</span>
-            <span>Frontend Developer Portfolio</span>
+            <!-- <span>Frontend Developer Portfolio</span> -->
+            <span>Web Publisher Portfolio</span>
             <div><a href="#top">Top ↑</a></div>
           </div>
         </div>

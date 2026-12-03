@@ -486,20 +486,34 @@ p span.break {
     filter: saturate(1.25);
 }
 
+/* GitHub / View / CLICK — 알약형 버튼 스타일 */
 .project-links, .card.project-links {
     display: flex;
-    gap: 18px;
+    gap: 10px;
     margin: 15px 0;
     font-size: 12px;
 }
 
-.project-links a{
-    color: #52635a;
-    transition: .2s;
+.project-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 106px;
+    height: 42px;
+    padding: 0 20px;
+    border: 1.5px solid #7d8782;
+    border-radius: 999px;
+    color: #3a353f;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: .1em;
+    transition: background-color .2s, color .2s;
 }
 
 .project-links a:hover {
-    color: #c66d80;
+    background: #3a353f;
+    color: #f8f7f3;
 }
 
 .project-link {
@@ -634,25 +648,41 @@ p span.break {
 }
 
 .works-slider {
-    max-width: 1440px;
-    height: 540px;
+    /* 프로젝트 카드(.container)와 동일한 좌우 여백 */
+    width: min(1400px, calc(100% - 80px));
+    margin: 0 auto;
+    /* 카드 콘텐츠 높이에 맞춰 자연스럽게 늘어나도록 */
+    height: auto;
 }
 
 .works-slide {
-    width: min(1150px, 84%);
-    height: 100%;
-    padding: 55px 60px;
-    border-radius: 14px;
-    background-color: #f2edd7;
-    background-position: center right;
-    background-repeat: no-repeat;
-    background-size: contain;
+    /* swiper JS가 인라인 폭을 주기 전까지 보이는 기본 폭 (모바일 = 1개 기준) */
+    width: 100%;
+    /* swiper 기본 규칙(height:100%)이 짧은 카드 아래를 비우므로 auto로 덮어써
+       flex stretch로 모든 슬라이드 높이를 균일하게 맞춤 */
+    height: auto;
+    /* 프로젝트 카드(.project-card)와 동일한 카드 스타일 */
+    background: #eeebe4;
+    padding-bottom: 28px;
+    overflow: hidden;
 }
 
-.works-slider-block.second .works-slide {
+/* swiper 기본 규칙(.swiper-slide { height:100% })보다 높은 우선순위로 지정 —
+   auto가 되어야 flex stretch로 모든 슬라이드 높이가 균일해짐 */
+.works-slider .swiper-slide.works-slide {
+    height: auto;
+}
+
+/* 슬라이드 상단 이미지 영역 — 프로젝트 카드 .project-thumb 과 동일 */
+.works-thumb {
+    background-color: #f2edd7;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.works-slider-block.second .works-thumb {
     background-color: #f9ebde;
-    background-position: bottom right;
-    background-size: 72%;
 }
 
 .w1-1 { background-image: url(../images/works1_01.png); }
@@ -666,84 +696,35 @@ p span.break {
 .w2-3 { background-image: url(../images/works2_03.png); }
 .w2-4 { background-image: url(../images/works2_04.png); }
 
-.works-content {
+/* 슬라이드 안쪽 h3 / p — 기존 규칙이 .project-card 스코프에만 있어 별도 지정 */
+.works-slide {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    height: 100%;
-    color: #3a353f;
 }
 
-.works-inner {
-    display: flex;
-    flex-direction: column;
-    gap: 52px;
+.works-slide h3 {
+    margin: 14px 25px 4px;
+    font-size: 24px;
+    line-height: 1.5;
+    letter-spacing: -.05em;
+    /* 제목 줄 수 차이로 아래 요소가 밀리지 않도록 2줄 높이 고정 */
+    min-height: 3em;
 }
 
-.works-title p {
-    margin: 0 0 12px;
+.works-slide p {
+    margin: 0 25px 18px;
+    color: #748079;
     font-size: 13px;
+    line-height: 1.5;
+    /* 설명 줄 수 차이로 아래 요소가 밀리지 않도록 2줄 높이 고정 */
+    min-height: 3em;
 }
 
-.works-title strong {
-    display: block;
-    font-size: 46px;
-    line-height: 1.16;
-    letter-spacing: -.055em;
+/* 기간 / 퍼블리싱 기여도 / 사용 툴 / CLICK 은 카드 하단에 고정해
+   슬라이드마다 동일한 위치에 오도록 함 */
+.works-slide .card-facts {
+    margin-top: auto;
 }
-
-.works-slider-block.second .works-title strong {
-    font-size: 38px;
-}
-
-.works-text {
-    font-size: 14px;
-    line-height: 1.95;
-    color: #4a444c;
-}
-
-.works-text .pages {
-    margin-bottom: 22px;
-}
-
-.works-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 106px;
-    height: 42px;
-    border: 1.5px solid #3a353f;
-    border-radius: 999px;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: .1em;
-    transition: background-color .2s, color .2s;
-}
-
-.works-btn:hover {
-    background: #3a353f;
-    color: #f8f7f3;
-}
-
-.works-controls .swiper-pagination {
-    position: static;
-    width: auto;
-    margin: 0 6px;
-}
-
-.works-controls .swiper-pagination-bullet {
-    width: 7px;
-    height: 7px;
-    background: #c9d0c8;
-    opacity: 1;
-    transition: .2s;
-}
-
-.works-controls .swiper-pagination-bullet-active {
-    background: #25302c;
-}
-.swiper .swiper-notification,
-
 
 /* skills */
 .skills {
@@ -788,7 +769,7 @@ p span.break {
 
 /* contact */
 .contact {
-    padding-bottom: 45px;
+    padding-bottom: 20px;
 }
 .contact_inner {
     position: relative;
@@ -927,26 +908,12 @@ p span.break {
     }
 
     .works-slider {
-        height: 440px;
+        width: min(100% - 40px, 700px);
+        height: auto;
     }
 
     .works-slide {
         width: 92%;
-        padding: 32px;
-    }
-
-    .works-inner {
-        gap: 30px;
-    }
-
-    .works-title strong,
-    .works-slider-block.second .works-title strong {
-        font-size: 28px;
-    }
-
-    .works-text {
-        font-size: 13px;
-        line-height: 1.8;
     }
 
     /* 러닝앤코 슬라이드는 모바일용 이미지로 교체 */
@@ -956,22 +923,14 @@ p span.break {
     .w1-4 { background-image: url("../images/works1_04_m.png"); }
     .w1-5 { background-image: url("../images/works1_05_m.png"); }
 
-    .works-slide,
-    .works-slider-block.second .works-slide {
-        background-position: right bottom;
-        background-size: 50%;
-    }
-
     /* Case */
     .case-copy {
         padding-top: 0;
     }
 
     /* Contact */
-    .contact_bottom {
-        margin-top: 100px;
-        grid-template-columns: 1fr;
-        gap: 10px;
+    .contact {
+        padding-bottom: 20px;
     }
 
     /* Utility */
@@ -979,11 +938,13 @@ p span.break {
         display: none;
     }
 }
-
-
-/* ==========================================================================
-   15. Responsive — Small Mobile (max-width: 500px)
-   ========================================================================== */
+@media (max-width: 650px) {
+    .contact_bottom {
+        margin-top: 100px;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
 @media (max-width: 500px) {
     /* Layout */
     .container {
@@ -1041,48 +1002,22 @@ p span.break {
     }
 
     .works-slider {
-        height: 400px;
+        width: calc(100% - 32px);
+        height: auto;
     }
 
     .works-slide {
         width: 94%;
-        padding: 26px 24px;
     }
 
     .works-slider-block.second {
         margin-top: 45px;
     }
 
-    .works-inner {
-        gap: 20px;
-    }
-
-    .works-title p {
-        font-size: 11px;
-    }
-
-    .works-title strong,
-    .works-slider-block.second .works-title strong {
-        font-size: 22px;
-    }
-
-    .works-text {
-        font-size: 12px;
-        line-height: 1.7;
-    }
-
-    .works-text .pages {
-        margin-bottom: 12px;
-    }
-
-    .works-slide,
-    .works-slider-block.second .works-slide {
-        background-size: 42%;
-    }
-
-    .works-btn {
-        width: 84px;
-        height: 32px;
+    .project-links a {
+        min-width: 84px;
+        height: 34px;
+        padding: 0 14px;
         font-size: 11px;
     }
     /* Contact */
@@ -1092,5 +1027,22 @@ p span.break {
 
     .contact_bottom {
         font-size: 10px;
+    }
+}
+
+/* =========================================================
+   슬라이드 2개씩 표시 — 768px 이상(PC/태블릿)
+   swiper JS가 실행되기 전/실행에 실패해도 2개로 보이도록 CSS로 보장
+   (가장 뒤에 선언해 max-width 구간의 92%/94% 규칙을 덮어씀)
+   ========================================================= */
+@media (min-width: 768px) {
+    .works-slide {
+        width: calc((100% - 30px) / 2);
+    }
+}
+
+@media (min-width: 1200px) {
+    .works-slide {
+        width: calc((100% - 50px) / 2);
     }
 }
