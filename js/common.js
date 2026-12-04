@@ -55,7 +55,8 @@ document.querySelectorAll('.works-slider-block').forEach(block => {
     loop: true,
     spaceBetween: 24,
     breakpoints: {
-      768: { slidesPerView: 2, centeredSlides: false, spaceBetween: 30 },
+      // 프로젝트 카드(.project-grid 1열 전환: 900px)와 동일한 구간에서 1↔2개 전환
+      901: { slidesPerView: 2, centeredSlides: false, spaceBetween: 30 },
       1200: { slidesPerView: 2, centeredSlides: false, spaceBetween: 50 },
     },
     autoplay: {
